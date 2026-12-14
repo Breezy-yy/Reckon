@@ -1,4 +1,6 @@
-# Reckon
+# Reckon (pre-alpha)
+
+> **Status: pre-alpha (`0.1.0-pre-alpha`).** Expect false positives, false negatives, and breaking changes between builds.
 
 Reckon is a client-only Fabric mod for Minecraft **1.21.11** that watches the players your client can already see and shows a HUD line when their movement (or a combat proxy) looks suspicious.
 
@@ -21,7 +23,7 @@ It is a **detector, not an anti-cheat you can rely on for enforcement**:
 ## Install
 
 1. Install Fabric Loader 0.20.1 or newer for Minecraft 1.21.11.
-2. Put Fabric API and `reckon-0.1.0.jar` in your `.minecraft/mods` folder.
+2. Put Fabric API and `reckon-0.1.0-pre-alpha.jar` in your `.minecraft/mods` folder.
 3. Launch the game and join a world or server.
 4. Check the server's rules. Many servers allow client-only mods, but some do not; Reckon does not change what you send to the server.
 
@@ -76,7 +78,7 @@ Requires JDK 21. The Gradle wrapper, Loom 1.16.1, and Fabric's official mappings
 
 ```bash
 ./gradlew test          # 20 pure-logic tests, no Minecraft runtime needed
-./gradlew build         # jar in build/libs/reckon-0.1.0.jar
+./gradlew build         # jar in build/libs/reckon-0.1.0-pre-alpha.jar
 ./gradlew runClient     # dev client; needs a display
 ```
 
