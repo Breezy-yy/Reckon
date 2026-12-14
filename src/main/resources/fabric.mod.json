@@ -1,0 +1,29 @@
+{
+	"schemaVersion": 1,
+	"id": "reckon",
+	"version": "${version}",
+	"name": "Reckon",
+	"description": "Client-only movement and combat-suspicion HUD. Flags impossible-looking movement for you and players you can see. Nothing is sent to the server and no action is taken automatically.",
+	"authors": [
+		"Breezy"
+	],
+	"license": "MIT",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"dev.breezy.reckon.ReckonClient"
+		]
+	},
+	"mixins": [
+		{
+			"config": "reckon.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
